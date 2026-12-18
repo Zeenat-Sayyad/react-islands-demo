@@ -1,0 +1,23 @@
+#
+# This file contains the cache rules, and can be customized.
+#
+# By default, it includes the default rules.
+#
+
+$include "./default_rules.any"
+
+# Never cache the per-visitor current-user-info endpoint used to hydrate
+# the userauthcontrol component client-side.
+/0100 {
+	/glob "/bin/react-islands-demo/userinfo.json"
+	/type "deny"
+}
+
+
+
+# Never cache per-user React island data. islands-pagedata.json (authored content)
+# stays cacheable; islands-servicedata.json carries user-specific data.
+/0101 {
+	/glob "*.islands-servicedata.json"
+	/type "deny"
+}

@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 300" role="img" aria-labelledby="logoTitle">
+    <title id="logoTitle">Acme</title>
+    <circle cx="150" cy="150" r="120" fill="#1231D6"/>
+    <path d="M150 70 L215 220 H185 L170 182 H130 L115 220 H85 Z M140 156 H160 L150 128 Z" fill="#ffffff"/>
+    <text x="320" y="200" font-family="Arial, Helvetica, sans-serif" font-size="150" font-weight="700" fill="#1231D6">Acme</text>
+</svg>

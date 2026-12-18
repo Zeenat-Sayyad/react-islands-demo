@@ -1,0 +1,9 @@
+{
+    "auth.loginform.selector.paths": [
+        "/content/react-islands-demo/us/en"
+    ],
+    "auth.loginform.default": "/content/react-islands-demo/us/en/login.html",
+    "auth.loginform.mapping": [
+        "/content/react-islands-demo/us/en:/content/react-islands-demo/us/en/login.html"
+    ]
+}

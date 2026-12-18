@@ -1,0 +1,10 @@
+{
+    "scripts": [
+        "create path (sling:OrderedFolder) /content/dam/react-islands-demo",
+        "create path (nt:unstructured) /content/dam/react-islands-demo/jcr:content",
+        "set properties on /content/dam/react-islands-demo/jcr:content\n  set cq:conf{String} to /conf/react-islands-demo\n  set jcr:title{String} to \"React Islands Demo\"\nend",
+        "# --- AEM public read access for the site ---\n# All site content, DAM assets, and experience fragments are publicly\n# readable. No deny ACEs are set.\ncreate group site-members with path /home/groups/react-islands-demo\nset ACL for everyone\n    allow jcr:read on /content/react-islands-demo\n    allow jcr:read on /content/react-islands-demo/us/en\n    allow jcr:read on /content/react-islands-demo/us/en/login\n    allow jcr:read on /content/experience-fragments/react-islands-demo\n    allow jcr:read on /content/dam/react-islands-demo\n    allow jcr:read on /conf/react-islands-demo\n    allow jcr:read on /apps/react-islands-demo\nend\nset ACL for site-members\n    allow jcr:read on /content/react-islands-demo/us/en\nend"
+    ]
+}
+
+

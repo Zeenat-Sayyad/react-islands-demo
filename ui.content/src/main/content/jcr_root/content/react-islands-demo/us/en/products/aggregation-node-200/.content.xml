@@ -1,0 +1,47 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<jcr:root xmlns:jcr="http://www.jcp.org/jcr/1.0" xmlns:nt="http://www.jcp.org/jcr/nt/1.0" xmlns:cq="http://www.day.com/jcr/cq/1.0" xmlns:sling="http://sling.apache.org/jcr/sling/1.0"
+    jcr:primaryType="cq:Page">
+    <jcr:content
+        cq:lastModified="{Date}2026-09-10T18:00:47.622+05:30"
+        cq:lastModifiedBy="admin"
+        cq:template="/conf/react-islands-demo/settings/wcm/templates/page-content"
+        jcr:description="Compact, high-density access platform for optical networks."
+        jcr:primaryType="cq:PageContent"
+        jcr:title="Aggregation Node 200"
+        sling:resourceType="react-islands-demo/components/page"
+        pageTitle="Aggregation Node 200">
+        <root
+            jcr:primaryType="nt:unstructured"
+            sling:resourceType="react-islands-demo/components/container"
+            layout="responsiveGrid">
+            <container
+                jcr:primaryType="nt:unstructured"
+                sling:resourceType="react-islands-demo/components/container"
+                layout="responsiveGrid">
+                <container
+                    jcr:primaryType="nt:unstructured"
+                    sling:resourceType="react-islands-demo/components/container"
+                    layout="responsiveGrid">
+                    <product_hero
+                        jcr:primaryType="nt:unstructured"
+                        sling:resourceType="react-islands-demo/components/react/product-hero"
+                        addLabel="Add to My Products"
+                        breadcrumbHomeLabel="Portal"
+                        ctaIcon="download"
+                        ctaLink="/content/react-islands-demo/us/en/products/acme-cloud"
+                        ctaText="Access Acme Cloud Dashboard"
+                        description="The Aggregation Node 200 delivers scalable Ethernet access with GPON, XGS-PON and Active Ethernet in a 2RU chassis."
+                        eyebrow="Enterprise Access Node"
+                        image="/content/dam/react-islands-demo/asset.jpg"
+                        imageBadge="2RU Compact Hardware"
+                        imageCaptionSubtitle="Engineered for high density and high temperature resilient deployments"
+                        imageCaptionTitle="Acme Aggregation Node 200 Chassis Architecture"
+                        loginMessage="Please log in to save products"
+                        removeLabel="In My Products"
+                        showBreadcrumbs="{Boolean}true"
+                        showFavorite="{Boolean}true"/>
+                </container>
+            </container>
+        </root>
+    </jcr:content>
+</jcr:root>

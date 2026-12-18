@@ -1,0 +1,6 @@
+{
+    "sling.auth.requirements": [
+        "+/content/react-islands-demo/us/en",
+        "-/content/react-islands-demo/us/en/login"
+    ]
+}

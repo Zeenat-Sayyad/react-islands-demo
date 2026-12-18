@@ -1,0 +1,115 @@
+{
+  "components": [
+    {
+      "resourceType": "react-islands-demo/components/react/product-hero",
+      "componentId": "product_hero",
+      "order": 5,
+      "isReact": true,
+      "data": {
+        "eyebrow": "Enterprise Access Node",
+        "description": "The Aggregation Node 200 delivers scalable Ethernet access with GPON, XGS-PON and Active Ethernet in a 2RU chassis. Perfect for service providers modernizing subscriber operations.",
+        "ctaText": "Access Acme Cloud Dashboard",
+        "ctaLink": "/content/react-islands-demo/us/en/products/acme-cloud",
+        "ctaIcon": "download",
+        "imageBadge": "2RU Compact Hardware",
+        "imageCaptionTitle": "Acme Aggregation Node 200 Chassis Architecture",
+        "imageCaptionSubtitle": "Engineered for high density and high temperature resilient deployments",
+        "addLabel": "Add to My Products",
+        "removeLabel": "In My Products",
+        "loginMessage": "Please log in to save products",
+        "pageTitle": "Aggregation Node 200",
+        "breadcrumbs": [
+          {
+            "title": "Portal",
+            "path": "/content/react-islands-demo/us/en"
+          },
+          {
+            "title": "Products",
+            "path": "/content/react-islands-demo/us/en/products"
+          },
+          {
+            "title": "Aggregation Node 200",
+            "path": "/content/react-islands-demo/us/en/products/aggregation-node-200"
+          }
+        ]
+      }
+    },
+    {
+      "resourceType": "react-islands-demo/components/react/profile-card",
+      "componentId": "profilecard",
+      "order": 1,
+      "isReact": true,
+      "data": {
+        "greetingPrefix": "Welcome back,",
+        "sectionLabel": "My Profile",
+        "favoritesLabel": "My Favorites",
+        "favoritesLink": "/content/react-islands-demo/us/en/my-favorites"
+      }
+    },
+    {
+      "resourceType": "react-islands-demo/components/react/product-list",
+      "componentId": "productlist",
+      "order": 2,
+      "isReact": true,
+      "data": {
+        "heading": "My Products",
+        "emptyMessage": "No products found in your account",
+        "showFilters": true,
+        "products": {
+          "items": [
+            {
+              "productName": "Router 1100",
+              "productPath": "/content/react-islands-demo/us/en/products/router-1100",
+              "productDescription": "High-performance ONT with 10G capability",
+              "productCategory": "Broadband"
+            },
+            {
+              "productName": "Aggregation Node 200",
+              "productPath": "/content/react-islands-demo/us/en/products/aggregation-node-200",
+              "productDescription": "Intelligent access edge platform for fiber deployments",
+              "productCategory": "Broadband"
+            },
+            {
+              "productName": "Mesh 4220",
+              "productPath": "/content/react-islands-demo/us/en/products/mesh-4220",
+              "productDescription": "Managed switch with advanced routing and PoE+",
+              "productCategory": "Ethernet CPE"
+            },
+            {
+              "productName": "Companion App",
+              "productPath": "/content/react-islands-demo/us/en/products/companion-app",
+              "productDescription": "Subscriber experience app for network management",
+              "productCategory": "Subscriber"
+            }
+          ]
+        },
+        "countLabel": "Active",
+        "ctaLabel": "Launch Dashboard"
+      }
+    },
+    {
+      "resourceType": "react-islands-demo/components/react/product-favorite",
+      "componentId": "productfavorite",
+      "order": 3,
+      "isReact": true,
+      "data": {
+        "addLabel": "Add to My Products",
+        "removeLabel": "In My Products",
+        "loginMessage": "Please log in to save products"
+      }
+    },
+    {
+      "resourceType": "react-islands-demo/components/react/network-dashboard",
+      "componentId": "networkdashboard",
+      "order": 4,
+      "isReact": true,
+      "data": {
+        "title": "Network Operations",
+        "subtitle": "Real-time view across every POP you operate",
+        "accentColor": "blue",
+        "ctaLabel": "Open Full Console",
+        "ctaLink": "#"
+      }
+    }
+  ]
+}

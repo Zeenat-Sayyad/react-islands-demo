@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<workspaceFilter version="1.0">
+    <filter root="/conf/react-islands-demo" mode="merge"/>
+    <!-- Force-replace the demo page (page + jcr:content) so authored components land in JCR.
+         Must come BEFORE the broader /content/react-islands-demo merge filter.
+         NOTE: root must be the page node, not jcr:content, because the on-disk
+         serialization is islands-demo/.content.xml (a cq:Page with jcr:content child),
+         not islands-demo/_jcr_content/.content.xml. A filter rooted at jcr:content
+         caused vault to delete jcr:content and never re-import it. -->
+    <filter root="/content/react-islands-demo/us/en/islands-demo"/>
+    <!-- Login page (public, no session required) -->
+    <filter root="/content/react-islands-demo/us/en/login"/>
+    <!-- Force-replace product detail pages so newly authored components (e.g. product-favorite) land in JCR.
+         These must come BEFORE the broader /content/react-islands-demo merge filter below. -->
+    <filter root="/content/react-islands-demo/us/en/products/acme-cloud"/>
+    <filter root="/content/react-islands-demo/us/en/products/home-wifi-systems"/>
+    <filter root="/content/react-islands-demo/us/en/products/smart-home-services"/>
+    <filter root="/content/react-islands-demo/us/en/products/edge-gateway"/>
+    <filter root="/content/react-islands-demo/us/en/products/core-switch"/>
+    <filter root="/content/react-islands-demo/us/en/products/access-node-200"/>
+    <filter root="/content/react-islands-demo/us/en/products/access-node-series"/>
+    <filter root="/content/react-islands-demo/us/en/products/aggregation-node-200"/>
+    <filter root="/content/react-islands-demo/us/en/products/optical-node-900"/>
+    <filter root="/content/react-islands-demo/us/en/products/aggregation-platform"/>
+    <filter root="/content/react-islands-demo" mode="merge"/>
+    <filter root="/content/dam/react-islands-demo" mode="merge">
+        <exclude pattern="/content/dam/react-islands-demo(/.*)?"/>
+        <include pattern="/content/dam/react-islands-demo/jcr:content(/.*)?"/>
+    </filter>
+    <filter root="/content/dam/react-islands-demo/asset.jpg" mode="merge"/>
+    <filter root="/content/dam/react-islands-demo/logo.svg" mode="merge"/>
+    <filter root="/content/experience-fragments/react-islands-demo/us/en/site/header"/>
+    <filter root="/content/experience-fragments/react-islands-demo/us/en/site/footer"/>
+    <filter root="/content/experience-fragments/react-islands-demo/us/en/site/navigation"/>
+    <filter root="/content/experience-fragments/react-islands-demo" mode="merge"/>
+</workspaceFilter>

@@ -1,0 +1,6 @@
+{
+  "mobile.resourceTypes": [
+    "react-islands-demo/components/page"
+  ],
+  "README": "Indicate which page resource types should display the mobile emulators."
+}

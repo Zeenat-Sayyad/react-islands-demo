@@ -1,0 +1,238 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<jcr:root xmlns:sling="http://sling.apache.org/jcr/sling/1.0" xmlns:cq="http://www.day.com/jcr/cq/1.0" xmlns:jcr="http://www.jcp.org/jcr/1.0" xmlns:nt="http://www.jcp.org/jcr/nt/1.0"
+    jcr:primaryType="cq:Page">
+    <jcr:content
+        jcr:primaryType="cq:PageContent"
+        cq:tags="[]"
+        cq:template="/conf/react-islands-demo/settings/wcm/templates/xf-web-variation"
+        cq:xfMasterVariation="{Boolean}true"
+        cq:xfVariantType="web"
+        jcr:title="Header"
+        sling:resourceType="react-islands-demo/components/xfpage">
+        <root
+            jcr:primaryType="nt:unstructured"
+            sling:resourceType="react-islands-demo/components/container"
+            layout="simple">
+            <header
+                jcr:primaryType="nt:unstructured"
+                sling:resourceType="react-islands-demo/components/header"
+                logo="/content/dam/react-islands-demo/logo.svg"
+                alt="Acme"
+                accessibilityLabel="Acme home"
+                aspectRatio="4/1"
+                homeUrl="/content/react-islands-demo/us/en/islands-demo">
+                <utilitynav
+                    jcr:primaryType="nt:unstructured"
+                    sling:resourceType="react-islands-demo/components/utilitynav">
+                    <userauthcontrol
+                        jcr:primaryType="nt:unstructured"
+                        sling:resourceType="react-islands-demo/components/userauthcontrol"
+                        homeUrl="/content/react-islands-demo/us/en"
+                        loginUrl="/content/react-islands-demo/us/en/login.html"
+                        logoutRedirectPath="/content/react-islands-demo/us/en/login.html"/>
+                </utilitynav>
+                <navigation
+                    jcr:primaryType="nt:unstructured"
+                    sling:resourceType="react-islands-demo/components/navigation">
+                    <products
+                        jcr:primaryType="nt:unstructured"
+                        sling:resourceType="react-islands-demo/components/navigation-panel"
+                        cq:panelTitle="Products"
+                        fragmentVariationPath="/content/experience-fragments/react-islands-demo/us/en/site/navigation/products-featured/master">
+                        <panels
+                            jcr:primaryType="nt:unstructured">
+                            <item0
+                                jcr:primaryType="nt:unstructured"
+                                heading="Access Systems">
+                                <links
+                                    jcr:primaryType="nt:unstructured">
+                                    <item0
+                                        jcr:primaryType="nt:unstructured"
+                                        label="Aggregation Node 200"
+                                        url="/content/react-islands-demo/us/en/products/aggregation-node-200"/>
+                                    <item1
+                                        jcr:primaryType="nt:unstructured"
+                                        label="Optical Node 900"
+                                        url="/content/react-islands-demo/us/en/products/optical-node-900"/>
+                                    <item2
+                                        jcr:primaryType="nt:unstructured"
+                                        label="Access Node 200"
+                                        url="/content/react-islands-demo/us/en/products/access-node-200"/>
+                                    <item3
+                                        jcr:primaryType="nt:unstructured"
+                                        label="Access Node Series"
+                                        url="/content/react-islands-demo/us/en/products/access-node-series"/>
+                                    <item4
+                                        jcr:primaryType="nt:unstructured"
+                                        label="Aggregation Platform"
+                                        url="/content/react-islands-demo/us/en/products/aggregation-platform"/>
+                                </links>
+                            </item0>
+                            <item1
+                                jcr:primaryType="nt:unstructured"
+                                heading="Legacy Platforms">
+                                <links
+                                    jcr:primaryType="nt:unstructured">
+                                    <item0
+                                        jcr:primaryType="nt:unstructured"
+                                        label="Edge Gateway"
+                                        url="/content/react-islands-demo/us/en/products/edge-gateway"/>
+                                    <item1
+                                        jcr:primaryType="nt:unstructured"
+                                        label="Core Switch"
+                                        url="/content/react-islands-demo/us/en/products/core-switch"/>
+                                </links>
+                            </item1>
+                            <item2
+                                jcr:primaryType="nt:unstructured"
+                                heading="Subscriber Systems">
+                                <links
+                                    jcr:primaryType="nt:unstructured">
+                                    <item0
+                                        jcr:primaryType="nt:unstructured"
+                                        label="Home Wi-Fi Systems"
+                                        url="/content/react-islands-demo/us/en/products/home-wifi-systems"/>
+                                </links>
+                            </item2>
+                            <item3
+                                jcr:primaryType="nt:unstructured"
+                                heading="Software &amp; Cloud">
+                                <links
+                                    jcr:primaryType="nt:unstructured">
+                                    <item0
+                                        jcr:primaryType="nt:unstructured"
+                                        label="Acme Cloud"
+                                        url="/content/react-islands-demo/us/en/products/acme-cloud"/>
+                                    <item1
+                                        jcr:primaryType="nt:unstructured"
+                                        label="Smart Home Services"
+                                        url="/content/react-islands-demo/us/en/products/smart-home-services"/>
+                                </links>
+                            </item3>
+                        </panels>
+                        <bottomLinks
+                            jcr:primaryType="nt:unstructured">
+                            <item0
+                                jcr:primaryType="nt:unstructured"
+                                label="All products"
+                                url="/content/react-islands-demo/us/en/products"/>
+                        </bottomLinks>
+                    </products>
+                    <solutions
+                        jcr:primaryType="nt:unstructured"
+                        sling:resourceType="react-islands-demo/components/navigation-panel"
+                        cq:panelTitle="Solutions"
+                        fragmentVariationPath="/content/experience-fragments/react-islands-demo/us/en/site/navigation/solutions-featured/master">
+                        <panels
+                            jcr:primaryType="nt:unstructured">
+                            <item0
+                                jcr:primaryType="nt:unstructured"
+                                heading="Solutions">
+                                <links
+                                    jcr:primaryType="nt:unstructured">
+                                    <item0
+                                        jcr:primaryType="nt:unstructured"
+                                        label="Managed Wi-Fi"
+                                        url="/content/react-islands-demo/us/en/solutions/managed-wifi"/>
+                                    <item1
+                                        jcr:primaryType="nt:unstructured"
+                                        label="Subscriber Experience"
+                                        url="/content/react-islands-demo/us/en/solutions/subscriber-experience"/>
+                                </links>
+                            </item0>
+                        </panels>
+                        <bottomLinks
+                            jcr:primaryType="nt:unstructured">
+                            <item0
+                                jcr:primaryType="nt:unstructured"
+                                label="All solutions"
+                                url="/content/react-islands-demo/us/en/solutions"/>
+                        </bottomLinks>
+                    </solutions>
+                    <resources
+                        jcr:primaryType="nt:unstructured"
+                        sling:resourceType="react-islands-demo/components/navigation-panel"
+                        cq:panelTitle="Resources"
+                        fragmentVariationPath="/content/experience-fragments/react-islands-demo/us/en/site/navigation/resources-featured/master">
+                        <panels
+                            jcr:primaryType="nt:unstructured">
+                            <item0
+                                jcr:primaryType="nt:unstructured"
+                                heading="Learn">
+                                <links
+                                    jcr:primaryType="nt:unstructured">
+                                    <item0
+                                        jcr:primaryType="nt:unstructured"
+                                        label="Webinars"
+                                        url="/content/react-islands-demo/us/en/resources/webinars"/>
+                                    <item1
+                                        jcr:primaryType="nt:unstructured"
+                                        label="Whitepapers"
+                                        url="/content/react-islands-demo/us/en/resources/whitepapers"/>
+                                </links>
+                            </item0>
+                            <item1
+                                jcr:primaryType="nt:unstructured"
+                                heading="Blog">
+                                <links
+                                    jcr:primaryType="nt:unstructured">
+                                    <item0
+                                        jcr:primaryType="nt:unstructured"
+                                        label="Islands Architecture with AEM"
+                                        url="/content/react-islands-demo/us/en/blogs/islands-architecture-aem"/>
+                                    <item1
+                                        jcr:primaryType="nt:unstructured"
+                                        label="Performance Best Practices"
+                                        url="/content/react-islands-demo/us/en/blogs/performance-best-practices"/>
+                                    <item2
+                                        jcr:primaryType="nt:unstructured"
+                                        label="React Islands in AEM"
+                                        url="/content/react-islands-demo/us/en/blogs/react-islands-aem"/>
+                                </links>
+                            </item1>
+                        </panels>
+                        <bottomLinks
+                            jcr:primaryType="nt:unstructured">
+                            <item0
+                                jcr:primaryType="nt:unstructured"
+                                label="All resources"
+                                url="/content/react-islands-demo/us/en/resources"/>
+                            <item1
+                                jcr:primaryType="nt:unstructured"
+                                label="Blog"
+                                url="/content/react-islands-demo/us/en/blogs"/>
+                        </bottomLinks>
+                    </resources>
+                    <about
+                        jcr:primaryType="nt:unstructured"
+                        sling:resourceType="react-islands-demo/components/navigation-panel"
+                        cq:panelTitle="About"
+                        fragmentVariationPath="/content/experience-fragments/react-islands-demo/us/en/site/navigation/about-featured/master">
+                        <panels
+                            jcr:primaryType="nt:unstructured">
+                            <item0
+                                jcr:primaryType="nt:unstructured"
+                                heading="Company">
+                                <links
+                                    jcr:primaryType="nt:unstructured">
+                                    <item0
+                                        jcr:primaryType="nt:unstructured"
+                                        label="About Acme"
+                                        url="/content/react-islands-demo/us/en/about"/>
+                                    <item1
+                                        jcr:primaryType="nt:unstructured"
+                                        label="Leadership Team"
+                                        url="/content/react-islands-demo/us/en/about/leadership"/>
+                                    <item2
+                                        jcr:primaryType="nt:unstructured"
+                                        label="Careers"
+                                        url="/content/react-islands-demo/us/en/about/careers"/>
+                                </links>
+                            </item0>
+                        </panels>
+                    </about>
+                </navigation>
+            </header>
+        </root>
+    </jcr:content>
+</jcr:root>
